@@ -1,10 +1,14 @@
 # Sampling or Coordination?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847714.svg)](https://doi.org/10.5281/zenodo.24847714)
+
 Code, prompts and per-record logs for the paper
 
 > **Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM
 > Agent Workflows.** Abel Yagubyan, Independent Researcher, 2026.
-> arXiv identifier: to be added.
+> Preprint: [doi:10.5281/zenodo.24847714](https://doi.org/10.5281/zenodo.24847714) (Zenodo).
+> arXiv identifier: to be added. A short version is a non-archival poster at AAI-BD,
+> Cross-AI Symposium 2026.
 
 The paper compares, on one small open model (Qwen2.5-3B-Instruct, 4-bit, served locally by
 Ollama), a single call (SA), self-consistency (SC, majority vote over k samples),
@@ -363,3 +367,17 @@ is in preparation.
 ## Citation
 
 See `CITATION.cff`.
+
+## Citation
+
+```bibtex
+@misc{yagubyan2026sampling,
+  title     = {Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model {LLM} Agent Workflows},
+  author    = {Yagubyan, Abel},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24847714},
+  url       = {https://doi.org/10.5281/zenodo.24847714},
+  note      = {Preprint}
+}
+```
