@@ -1,5 +1,6 @@
 # Sampling or Coordination?
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.15580-b31b1b.svg)](https://arxiv.org/abs/2612.15580)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847714.svg)](https://doi.org/10.5281/zenodo.24847714)
 
 Code, prompts and per-record logs for the paper
@@ -7,7 +8,7 @@ Code, prompts and per-record logs for the paper
 > **Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model LLM
 > Agent Workflows.** Abel Yagubyan, Independent Researcher, 2026.
 > Preprint: [doi:10.5281/zenodo.24847714](https://doi.org/10.5281/zenodo.24847714) (Zenodo).
-> arXiv identifier: to be added. A short version is a non-archival poster at AAI-BD,
+> arXiv: [2612.15580](https://arxiv.org/abs/2612.15580). A short version is a non-archival poster at AAI-BD,
 > Cross-AI Symposium 2026.
 
 The paper compares, on one small open model (Qwen2.5-3B-Instruct, 4-bit, served locally by
@@ -371,13 +372,12 @@ See `CITATION.cff`.
 ## Citation
 
 ```bibtex
-@misc{yagubyan2026sampling,
-  title     = {Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model {LLM} Agent Workflows},
-  author    = {Yagubyan, Abel},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24847714},
-  url       = {https://doi.org/10.5281/zenodo.24847714},
-  note      = {Preprint}
+@article{yagubyan2026sampling,
+  title   = {Sampling or Coordination? Cost-Accuracy Frontiers for Homogeneous Small-Model {LLM} Agent Workflows},
+  author  = {Yagubyan, Abel},
+  journal = {arXiv preprint arXiv:2612.15580},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.15580},
+  url     = {https://arxiv.org/abs/2612.15580}
 }
 ```
